@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+
+<CricketTeam>
+
+<Team country="Australia">
+<player>Smith</player>
+<runs>8000</runs>
+<wicket>20</wicket>
+</Team>
+
+</CricketTeam>
